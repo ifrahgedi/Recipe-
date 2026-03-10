@@ -1,0 +1,127 @@
+body {
+    background-color: #f3e5d7;
+   display: flex;
+   justify-content: center; 
+   font-family: sans-serif;
+   padding: 40px 20px;
+} 
+.container {
+    max-width: 600px;
+    background-color: whitesmoke;
+   border-radius: 20px;
+   text-align: center;
+   margin: 40px auto;
+padding: 25px;
+}
+
+h1 {
+    font-family: serif;
+}
+
+img {
+
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+
+}
+
+h2 {
+    color: rgba(170, 10, 10, 0.664);
+    text-align: left;
+   
+}
+
+.details {
+    background-color: #fdf1f8;
+    border-radius: 15px;
+
+    padding: 20px;
+    list-style-position: outside;
+    text-align: left;
+}
+
+.details ul {
+    margin-bottom: 0;
+
+}
+
+.details li {
+    margin-bottom: 13px;
+
+}
+
+.details h2 {
+    font-size: 20px;
+}
+
+
+.ingredients {
+    border-radius: 15px;
+   padding: 30px;
+    list-style-position: outside;
+    text-align: left; 
+}
+
+.ingredients ul {
+    margin-bottom: 0;
+
+}
+
+.ingredients li {
+    margin-bottom: 13px;
+
+}
+ 
+.bold {
+    font-weight: bold;
+}
+
+
+ .instructions {
+    border-radius: 15px;
+   padding: 30px;
+    list-style-position: outside;
+    text-align: left; 
+    line-height: 1.8;
+}
+
+.instructions ol {
+    margin-bottom: 0;
+
+}
+
+.instructions li {
+    margin-bottom: 15px;
+    
+}
+
+
+.instructions li::marker {
+    color:rgba(170, 10, 10, 0.664);
+    font-weight: bold;
+    
+}
+
+.nutrition-table{
+    width: 100%;
+   margin-top: 20px;
+   
+}
+.nutrition-table td {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;  /* Add a light border between rows */
+}
+
+.nutrition-table td:last-child {
+    font-weight: bold;
+    color: rgba(170, 10, 10, 0.664);
+    text-align: left;
+}
+
+
+
+
+
+
+
